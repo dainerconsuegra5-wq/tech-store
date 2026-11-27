@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Música Favorita - Taller Multimedia</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Ritmos y Sonidos de Mi Música Favorita</h1>
+    <p>Un recorrido por mis géneros, canciones y artistas preferidos</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#galeria">Galería</a>
+    <a href="#video">Video</a>
+    <a href="#interactivo">Interactivo</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Sobre mi música favorita</h2>
+    <p>
+      La música acompaña mi día a día entre ritmos latinos, salsa, música costeña y sonidos urbanos.
+      En esta página comparto algunas imágenes, un clip audiovisual y funciones interactivas.
+    </p>
+    <img src="https://static.vecteezy.com/system/resources/thumbnails/066/548/901/small/music-notes-and-treble-clef-on-black-background-photo.jpeg" alt="Portada musical">
+  </section>
+
+  <section id="galeria">
+    <h2>Galería multimedia</h2>
+    <p>Algunas imágenes representativas de mis ritmos y presentaciones favoritas.</p>
+    <div class="galeria-grid">
+      <img src="https://media.istockphoto.com/id/2230949171/es/foto/multitud-disfrutando-de-un-concierto-de-m%C3%BAsica-en-vivo-con-luces-brillantes-que-iluminan-la.jpg?s=612x612&w=0&k=20&c=vArL_SpIRXpCSjZar7I2sHslIgoOBJQ6fa2cwyWwZj8=" alt="Concierto y luces en vivo">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzfJechb2sZ2b82VN-W3Mro1a2Oajv0ETPGk__MLB6Ig&s=10" alt="Instrumentos y percusión">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTimV-cjM1U1cZft_1ZaECSHCtjG4kR7Ldt0bnykF2mdw&s=10" alt="Audífonos y cabina de sonido">
+    </div>
+  </section>
+
+  <section id="video">
+    <h2>Contenido audiovisual</h2>
+    <p>Reproduce un video musical o clip de presentación guardado en tu carpeta del proyecto:</p>
+    <video controls width="400">
+      <source src="FANTA ROSARIO, Ñengo Flow, Hades66, Jon Z,  Luar la L - SI ME HICIERA EL DE LA LENGUA (REMIX).mp4" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+
+    <h3>Audio de muestra</h3>
+    <audio controls>
+      <source src="PRESENTACION PARA SONIDO EN VIDEO LIMPIA 2025 LIBRE GRATIS SONIDERO.mp3" type="audio/mpeg">
+      Tu navegador no soporta audio.
+    </audio>
+  </section>
+
+  <section id="interactivo">
+    <h2>Zona interactiva</h2>
+    <p>Haz clic en el botón para descubrir una recomendación musical aleatoria:</p>
+    <button type="button" onclick="mostrarMensaje()">Recomendación musical</button>
+    <button type="button" onclick="cambiarTemaColor()">Cambiar estilo de tarjeta</button>
+    <p id="mensaje-interactivo" class="resultado"></p>
+  </section>
+
+  <footer>
+    <p>Desarrollado por: Tu nombre — Primer Semestre</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
